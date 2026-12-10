@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "_source": "pricing.csv",
-  "_generatedAt": "2026-12-10T21:20:24.056Z",
+  "_generatedAt": "2026-12-10T21:29:22.102Z",
   "_review": "Compiled from the reviewed pricing.csv.",
   "models": {
     "claude-4-sonnet": {
@@ -2709,28 +2709,6 @@
       "cacheRead": 0.3,
       "cacheWrite": 0,
       "output": 15
-    },
-    "muse-ember-1.1": {
-      "displayName": "Muse Ember 1.1",
-      "baseModel": "muse-ember-1.1",
-      "isBase": true,
-      "mode": "standard",
-      "context": "default",
-      "contextMinTokens": null,
-      "contextLimit": null,
-      "detailRateSource": "none",
-      "detailInput": null,
-      "detailCacheRead": null,
-      "detailCacheWrite": null,
-      "detailOutput": null,
-      "inputMultiplier": null,
-      "cacheReadMultiplier": null,
-      "cacheWriteMultiplier": null,
-      "outputMultiplier": null,
-      "input": 0,
-      "cacheRead": 0,
-      "cacheWrite": 0,
-      "output": 0
     },
     "muse-spark-1.3": {
       "displayName": "Muse Spark 1.3",
